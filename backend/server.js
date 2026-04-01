@@ -9,3 +9,7 @@ res.json([]);
 });
 
 app.listen(3000, () => console.log("VitalSync API on :3000"));
+
+app.get('/test', (req, res) => {
+  res.send('endpoint 1');
+});
